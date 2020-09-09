@@ -1,0 +1,26 @@
+
+.corpo{
+    background-image: url('../img/fundoUser.svg');
+   
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+input[type=email],
+
+input[type=password]{  
+
+    
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid #cccc;
+   
+}
+input[type=text]{
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid #cccc;
+}
